@@ -189,7 +189,7 @@
     "webpack": "^1.12.9",
     "webpack-dev-server": "^1.14.0",
     "webpack-notifier": "^1.2.1",
-    "xml2js": "^0.4.15"
+    "xml2js": "^0.6.2"
   },
   "optionalDependencies": {
     "electron-installer-debian": "^0.3.0",
